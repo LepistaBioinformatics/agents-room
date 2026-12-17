@@ -40,6 +40,7 @@ jobs:
             dist/*.deb
             dist/*.rpm
             dist/latest-linux.yml
+            dist/latest-linux-arm64.yml
 
   # ── Windows ──────────────────────────────────────────────────────────────────
   build-win:
