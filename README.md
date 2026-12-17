@@ -136,7 +136,7 @@ Go to the [Releases](https://github.com/LepistaBioinformatics/agents-room/releas
 | Platform | File | Notes |
 |----------|------|-------|
 | **Windows** | `Agents Room-x.y.z-setup.exe` | NSIS installer, x64 or arm64 |
-| **Linux** | `Agents Room-x.y.z.AppImage` | Run anywhere, no install needed |
+| **Linux** | `Agents-Room-x.y.z-x86_64.AppImage` / `Agents-Room-x.y.z-arm64.AppImage` | Run anywhere, no install needed |
 | **Linux** | `agents-room_x.y.z_amd64.deb` | Debian / Ubuntu |
 
 #### Windows
@@ -146,8 +146,8 @@ Run the `.exe` installer. Windows Defender may show a SmartScreen prompt on firs
 #### Linux (AppImage)
 
 ```bash
-chmod +x "Agents Room-x.y.z.AppImage"
-./"Agents Room-x.y.z.AppImage"
+chmod +x Agents-Room-x.y.z-x86_64.AppImage
+./Agents-Room-x.y.z-x86_64.AppImage
 ```
 
 No installation required. To integrate with your desktop launcher, use [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher) or move the file to `~/.local/bin/`.
